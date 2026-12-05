@@ -1,0 +1,60 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft outer eclipse corona halo -->
+    <path android:pathData="M54,24a30,30 0 1,0 0,60a30,30 0 1,0 0,-60z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="58"
+                android:centerY="50"
+                android:gradientRadius="32"
+                android:type="radial">
+                <item android:color="#99D0BCFF" android:offset="0.58" />
+                <item android:color="#55EFB8C8" android:offset="0.78" />
+                <item android:color="#00000000" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Luminous crescent rim (slightly offset for eclipse look) -->
+    <path android:pathData="M54,30a24,24 0 1,0 0,48a24,24 0 1,0 0,-48z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="76"
+                android:endY="32"
+                android:startX="32"
+                android:startY="76"
+                android:type="linear">
+                <item android:color="#FF7C3AED" android:offset="0.0" />
+                <item android:color="#FFD0BCFF" android:offset="0.52" />
+                <item android:color="#FFFFE599" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Pitch-black eclipsing OLED moon disc -->
+    <path
+        android:fillColor="#FF050507"
+        android:pathData="M51.5,32.5a21.5,21.5 0 1,0 0,43a21.5,21.5 0 1,0 0,-43z" />
+
+    <!-- Subtle power glyph inside the dark disc -->
+    <path
+        android:pathData="M51.5,45.5v7"
+        android:strokeColor="#DDEADDFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+    <path
+        android:pathData="M46.3,48.5a7.2,7.2 0 1,0 10.4,0"
+        android:strokeColor="#AAD0BCFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+
+    <!-- 4-point diamond-ring star flare on top-right rim -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M71,37 L72.3,32.5 L73.6,37 L78,38.3 L73.6,39.6 L72.3,44 L71,39.6 L66.5,38.3 Z" />
+</vector>

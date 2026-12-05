@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Monochrome crescent eclipse + power line for Material You themed icons -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M54,30a24,24 0 1,0 0,48a24,24 0 1,0 0,-48zM51.5,33.5a20.5,20.5 0 1,1 0,41a20.5,20.5 0 1,1 0,-41z" />
+    <path
+        android:pathData="M51.5,45.5v7"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.8" />
+    <path
+        android:pathData="M46.3,48.5a7.2,7.2 0 1,0 10.4,0"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.8" />
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M71,37 L72.3,32.5 L73.6,37 L78,38.3 L73.6,39.6 L72.3,44 L71,39.6 L66.5,38.3 Z" />
+</vector>
